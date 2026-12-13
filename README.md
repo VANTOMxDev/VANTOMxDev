@@ -8,7 +8,7 @@
 [![Focus](https://img.shields.io/badge/Focus-Software%20Engineering-7c3aed?style=for-the-badge)](https://github.com/vantom-404)
 [![Open to Collaboration](https://img.shields.io/badge/Open%20to-Collaboration-0891b2?style=for-the-badge)](https://github.com/vantom-404)
 
-# `VANTOM-Dev`
+# `𝚅𝙰𝙽𝚃𝙾𝙼-𝙳𝚎𝚟`
 
 ### Software Engineer · Android Developer · Full-Stack Developer
 
