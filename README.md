@@ -24,26 +24,26 @@
 ## 👨‍💻 About / نبذة
 
 **EN**  
-I'm a software engineer interested in building modern applications across Android, desktop, and web. My work spans Kotlin-based Android development, audio-processing experiments, TypeScript applications, and practical developer tools. I value maintainable code, clear architecture, useful features, and polished user experiences.
+I'm a software engineer focused on building practical products across Android, web, and desktop. I work with Kotlin, Python, TypeScript, and modern frontend technologies, with interests spanning audio processing, media tools, creative platforms, and developer utilities. I care about maintainable architecture, performance, clear user experiences, and shipping software that solves real problems.
 
 **AR**  
-مهندس برمجيات مهتم بتطوير تطبيقات حديثة على Android وسطح المكتب والويب. تشمل اهتماماتي تطوير Android باستخدام Kotlin، ومعالجة الصوت، وتطبيقات TypeScript، وأدوات المطورين. أركز على جودة الكود، ووضوح البنية البرمجية، والوظائف العملية، وتجربة الاستخدام المتقنة.
+مهندس برمجيات أركز على بناء منتجات عملية على Android والويب وسطح المكتب. أعمل بتقنيات Kotlin وPython وTypeScript وتقنيات الواجهات الحديثة، مع اهتمام بمعالجة الصوت، وأدوات الوسائط، والمنصات الإبداعية، وأدوات المطورين. أهتم بالبنية البرمجية القابلة للصيانة، والأداء، وتجربة المستخدم الواضحة، وتحويل الأفكار إلى منتجات قابلة للاستخدام.
 
-- 🔭 **Current interests:** Android engineering, audio DSP, desktop utilities, and full-stack products.
-- 🧠 **Engineering approach:** maintainability, practical architecture, performance, and usability.
+- 🔭 **Current interests:** Android engineering, media processing, full-stack products, and desktop applications.
+- 🧠 **Engineering approach:** maintainable architecture, performance, accessibility, and practical UX.
 - 🤝 **Collaboration:** open to meaningful projects and technical collaboration.
 
 ## 🧰 Technology Stack / التقنيات
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=kotlin,python,ts,js,react,androidstudio,gradle,html,css,nodejs,git,github,docker&theme=dark" alt="Technology stack" />
+<img src="https://skillicons.dev/icons?i=kotlin,python,ts,js,react,flutter,dart,androidstudio,gradle,html,css,nodejs,git,github,docker&theme=dark" alt="Technology stack" />
 
 </div>
 
-**Primary areas:** Kotlin · Android · Jetpack Compose · Python · TypeScript · React · Git
+**Core technologies:** Kotlin · Android · Jetpack Compose · Python · TypeScript · React · Flutter · Git
 
-> This list represents technologies and areas of focus, not a claim that every technology is used in every repository.
+> This represents technologies and areas of focus; individual repositories may use different stacks.
 
 ## 🚀 Featured Projects / أبرز المشاريع
 
@@ -51,9 +51,33 @@ I'm a software engineer interested in building modern applications across Androi
 <tr>
 <td width="50%" valign="top">
 
-### 🎙️ [VocalTune](https://github.com/vantom-404/VocalTune)
+### 📥 [Vidoza Web](https://github.com/vantom-404/Vidoza-Web)
 
-An Android vocal-processing studio focused on real-time pitch correction, audio effects, and recording workflows.
+An Arabic-first media utility that detects supported platforms from a pasted public link, analyzes available media, and provides clear download options.
+
+**Tech:** React · TypeScript · Vite · Cloudflare Workers
+
+[🌐 Live Website](https://vidoza-web.pages.dev) · [Repository](https://github.com/vantom-404/Vidoza-Web)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎨 [StickerHub](https://github.com/vantom-404/StickerHub)
+
+A bilingual sticker platform for discovering packs, creating and customizing stickers, managing collections, and sharing content.
+
+**Tech:** React · TypeScript · Supabase · Cloudflare
+
+[🌐 Live App](https://hub.stikora.workers.dev) · [Repository](https://github.com/vantom-404/StickerHub)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎙️ [VocalTune Studio](https://github.com/vantom-404/VocalTune)
+
+An Android vocal-processing studio featuring real-time pitch correction, audio effects, and raw/tuned recording workflows.
 
 **Tech:** Kotlin · Jetpack Compose · Android Audio APIs · DSP
 
@@ -62,37 +86,35 @@ An Android vocal-processing studio focused on real-time pitch correction, audio 
 </td>
 <td width="50%" valign="top">
 
-### 🎨 [StickerHub](https://github.com/vantom-404/StickerHub)
+### 📰 [Alhakea News Maker](https://github.com/vantom-404/alhakea-news-maker)
 
-A WhatsApp sticker platform for creating, organizing, uploading, and sharing sticker packs, with an AI-assisted maker workflow.
+An Arabic-first visual news-card editor with article summarization, image composition, Arabic typography, and export tools.
 
-**Tech:** React · TypeScript · Supabase · Cloudflare
+**Tech:** React · TypeScript · Vite · Google GenAI
 
-[Repository](https://github.com/vantom-404/StickerHub)
+<sub>Private repository — access may be restricted.</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 📰 [Alhakea News Maker](https://github.com/vantom-404/alhakea-news-maker)
-
-Arabic-first visual news-card editor with article summarization, image composition, Arabic typography, and export-oriented canvas tools.
-
-**Tech:** React · TypeScript · Vite · Google GenAI
-
-[Repository](https://github.com/vantom-404/alhakea-news-maker)
-
-</td>
-<td width="50%" valign="top">
-
 ### 🎤 [MicDroid](https://github.com/vantom-404/MicDroid)
 
-Legacy Android audio recorder and pitch-correction application using the Autotalent native audio-processing code.
+An Android audio recorder and pitch-correction application based on the Autotalent native audio-processing code.
 
 **Tech:** Java · Android SDK · JNI · C
 
 [Repository](https://github.com/vantom-404/MicDroid)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧪 More experiments
+
+I also explore desktop utilities, automation, media workflows, and cross-platform application development.
+
+[Explore all repositories](https://github.com/vantom-404?tab=repositories)
 
 </td>
 </tr>
