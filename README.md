@@ -8,12 +8,18 @@
 [![Focus](https://img.shields.io/badge/Focus-Software%20Engineering-7c3aed?style=for-the-badge)](https://github.com/VANTOMxDev?tab=repositories)
 [![Collaboration](https://img.shields.io/badge/Open%20to-Meaningful%20Collaboration-0891b2?style=for-the-badge)](https://github.com/VANTOMxDev)
 
-<table align="center" border="1" cellpadding="12" cellspacing="0">
+<table align="center" border="0" cellpadding="1" cellspacing="0" bgcolor="#30363d">
+<tr>
+<td>
+<table align="center" border="0" cellpadding="16" cellspacing="0" bgcolor="#0d1117">
 <tr>
 <td align="center">
 
-## 𝚅𝙰𝙽𝚃𝙾𝙼-𝙳𝚎𝚟
+<h2>𝚅𝙰𝙽𝚃𝙾𝙼-𝙳𝚎𝚟</h2>
 
+</td>
+</tr>
+</table>
 </td>
 </tr>
 </table>
