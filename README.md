@@ -8,19 +8,28 @@
 [![Focus](https://img.shields.io/badge/Focus-Software%20Engineering-7c3aed?style=for-the-badge)](https://github.com/VANTOMxDev?tab=repositories)
 [![Collaboration](https://img.shields.io/badge/Open%20to-Meaningful%20Collaboration-0891b2?style=for-the-badge)](https://github.com/VANTOMxDev)
 
-<table align="center" border="0" cellpadding="1" cellspacing="0" bgcolor="#30363d">
+<table align="center" width="72%" border="0" cellpadding="0" cellspacing="0">
 <tr>
-<td>
-<table align="center" border="0" cellpadding="16" cellspacing="0" bgcolor="#0d1117">
+<td align="center" bgcolor="#161b22">
+
+<table width="100%" border="0" cellpadding="18" cellspacing="0">
 <tr>
 <td align="center">
 
+<sub>✦ &nbsp; SOFTWARE · ENGINEERING · CREATIVITY &nbsp; ✦</sub>
+
 <h2>𝚅𝙰𝙽𝚃𝙾𝙼-𝙳𝚎𝚟</h2>
+
+<sub>BUILDING IDEAS INTO SOFTWARE</sub>
 
 </td>
 </tr>
 </table>
+
 </td>
+</tr>
+<tr>
+<td height="2" bgcolor="#30363d"></td>
 </tr>
 </table>
 
