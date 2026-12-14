@@ -8,30 +8,11 @@
 [![Focus](https://img.shields.io/badge/Focus-Software%20Engineering-7c3aed?style=for-the-badge)](https://github.com/VANTOMxDev?tab=repositories)
 [![Collaboration](https://img.shields.io/badge/Open%20to-Meaningful%20Collaboration-0891b2?style=for-the-badge)](https://github.com/VANTOMxDev)
 
-<table align="center" width="72%" border="0" cellpadding="0" cellspacing="0">
-<tr>
-<td align="center" bgcolor="#161b22">
-
-<table width="100%" border="0" cellpadding="18" cellspacing="0">
-<tr>
-<td align="center">
-
-<sub>✦ &nbsp; SOFTWARE · ENGINEERING · CREATIVITY &nbsp; ✦</sub>
-
-<h2>𝚅𝙰𝙽𝚃𝙾𝙼-𝙳𝚎𝚟</h2>
-
-<sub>BUILDING IDEAS INTO SOFTWARE</sub>
-
-</td>
-</tr>
-</table>
-
-</td>
-</tr>
-<tr>
-<td height="2" bgcolor="#30363d"></td>
-</tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/vantom-dev-frame-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/vantom-dev-frame-light.svg" />
+  <img src="assets/vantom-dev-frame-dark.svg" alt="𝚅𝙰𝙽𝚃𝙾𝙼-𝙳𝚎𝚟 — Building Ideas Into Software" width="72%" />
+</picture>
 
 ### Software Engineer · Android Developer · Full-Stack Developer
 
