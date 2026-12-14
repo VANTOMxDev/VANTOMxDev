@@ -9,9 +9,9 @@
 [![Collaboration](https://img.shields.io/badge/Open%20to-Meaningful%20Collaboration-0891b2?style=for-the-badge)](https://github.com/VANTOMxDev)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/vantom-dev-frame-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/vantom-dev-frame-light.svg" />
-  <img src="assets/vantom-dev-frame-dark.svg" alt="𝚅𝙰𝙽𝚃𝙾𝙼-𝙳𝚎𝚟 — Building Ideas Into Software" width="72%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/vantom-dev-frame-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/vantom-dev-frame-light.svg?v=2" />
+  <img src="assets/vantom-dev-frame-dark.svg?v=2" alt="𝚅𝙰𝙽𝚃𝙾𝙼-𝙳𝚎𝚟 — Building Ideas Into Software" width="72%" />
 </picture>
 
 ### Software Engineer · Android Developer · Full-Stack Developer
