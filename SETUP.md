@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/vantomxdev-banner-animated.gif" alt="VANTOMxDev — Software Engineer and Product Builder" width="100%" />
+<img src="assets/vantomxdev-banner-glow-hq.gif" alt="VANTOMxDev — Software Engineer and Product Builder" width="100%" />
 
 <br/>
 
