@@ -99,11 +99,11 @@ An Arabic-first media utility designed to analyze supported public links and pre
 
 ### 🎨 [StickerHub](https://github.com/VANTOMxDev/StickerHub)
 
-A bilingual sticker platform for discovering packs, creating and customizing stickers, managing collections, and sharing content.
+A bilingual sticker platform for discovering packs, creating and customizing stickers, managing collections, and sharing content. *(Archived project — source preserved.)*
 
 **Tech:** React · TypeScript · Supabase · Cloudflare
 
-[🌐 Live App](https://hub.stikora.workers.dev) · [Source Code](https://github.com/VANTOMxDev/StickerHub)
+[Source Code](https://github.com/VANTOMxDev/StickerHub)
 
 </td>
 </tr>
