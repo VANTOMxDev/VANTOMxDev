@@ -4,9 +4,9 @@
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-VANTOMxDev-111827?style=for-the-badge&logo=github)](https://github.com/VANTOMxDev)
-[![Focus](https://img.shields.io/badge/Focus-Software%20Engineering-7c3aed?style=for-the-badge)](https://github.com/VANTOMxDev?tab=repositories)
-[![Collaboration](https://img.shields.io/badge/Open%20to-Meaningful%20Collaboration-0891b2?style=for-the-badge)](https://github.com/VANTOMxDev)
+[![GitHub](https://img.shields.io/badge/GitHub-VANTOMxDev-6D28D9?style=for-the-badge&logo=github&labelColor=0D1117)](https://github.com/VANTOMxDev)
+[![Focus](https://img.shields.io/badge/Focus-Software%20Engineering-A21CAF?style=for-the-badge&labelColor=0D1117)](https://github.com/VANTOMxDev?tab=repositories)
+[![Collaboration](https://img.shields.io/badge/Open%20to-Meaningful%20Collaboration-0E7490?style=for-the-badge&labelColor=0D1117)](https://github.com/VANTOMxDev)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/vantom-dev-frame-dark.svg?v=2" />
