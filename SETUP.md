@@ -1,10 +1,9 @@
-# VANTOM-404 GitHub Profile — Setup Guide
+# VANTOMxDev GitHub Profile — Setup Guide
 
-## 1. Create the special profile repository
-1. Sign in to GitHub as `vantom-404`.
-2. Create a **public** repository named exactly `vantom-404`.
-3. Initialize it with a README only if you prefer; otherwise create it empty.
-4. The repository name must exactly match the account username for GitHub to render it as the profile README.
+## 1. Profile repository
+1. Sign in to GitHub as `VANTOMxDev`.
+2. The profile content lives in the public repository `VANTOM-Dev`.
+3. Note: GitHub only renders a README on the profile page automatically when the repository name exactly matches the account username. If you want that automatic profile rendering, create a public repository named exactly `VANTOMxDev` and move `README.md` plus the `assets/` folder into it.
 
 ## 2. Upload the profile files
 Upload these files while preserving their paths:
@@ -18,11 +17,11 @@ Commit to the default branch (normally `main`). The banner path in README is rel
 Use `assets/vantom-mark.svg` as the source for your avatar. GitHub profile avatars are best uploaded as a square PNG/JPG; convert the SVG to a 512×512 PNG before uploading if GitHub does not accept SVG as the avatar source.
 
 ## 4. Pin the projects
-Open the profile page → Customize your pins, then pin:
-1. VocalTune
-2. StickerHub
-3. MicDroid
-4. alhakea-news-maker
+Open the profile page → Customize your pins, then pin the featured projects in the same order as the README:
+1. Vidoza-Web
+2. VocalTune
+3. StickerHub (archived — source preserved, live site retired)
+4. MicDroid
 
 Choose order based on which projects are currently most complete and demonstrable.
 
