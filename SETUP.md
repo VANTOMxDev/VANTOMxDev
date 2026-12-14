@@ -9,9 +9,9 @@
 [![Collaboration](https://img.shields.io/badge/Open%20to-Meaningful%20Collaboration-0891b2?style=for-the-badge)](https://github.com/VANTOMxDev)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/vantomxdev-frame-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/vantomxdev-frame-light.svg" />
-  <img src="assets/vantomxdev-frame-dark.svg" alt="𝚅𝙰𝙽𝚃𝙾𝙼x𝙳𝚎𝚟 — Building Ideas Into Software" width="72%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/vantom-dev-frame-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/vantom-dev-frame-light.svg" />
+  <img src="assets/vantom-dev-frame-dark.svg" alt="𝚅𝙰𝙽𝚃𝙾𝙼-𝙳𝚎𝚟 — Building Ideas Into Software" width="72%" />
 </picture>
 
 ### 🛠️ Profile Setup Guide · دليل إعداد صفحة البروفايل
@@ -48,8 +48,8 @@ VANTOMxDev/
 └── assets/
     ├── vantomxdev-banner.png           # Profile banner
     ├── vantom-mark.svg                # Editable brand mark
-    ├── vantomxdev-frame-dark.svg      # Name frame (dark theme)
-    └── vantomxdev-frame-light.svg     # Name frame (light theme)
+    ├── vantom-dev-frame-dark.svg      # Name frame (dark theme)
+    └── vantom-dev-frame-light.svg     # Name frame (light theme)
 ```
 
 Keep the `assets/` folder beside `README.md`: every image path in the README
@@ -74,8 +74,8 @@ Upload or edit the files while preserving their exact paths:
 - `SETUP.md`
 - `assets/vantomxdev-banner.png`
 - `assets/vantom-mark.svg`
-- `assets/vantomxdev-frame-dark.svg`
-- `assets/vantomxdev-frame-light.svg`
+- `assets/vantom-dev-frame-dark.svg`
+- `assets/vantom-dev-frame-light.svg`
 
 Commit with a clear message, for example:
 `docs(profile): refresh featured projects`.
@@ -143,7 +143,7 @@ those image lines does not affect the rest of the profile.
 | Stats cards are blank | Third-party endpoint rate-limited or down | Wait and recheck, or remove the card lines |
 | Old username in a link | Link predates the rename to `VANTOMxDev` | Update it to `github.com/VANTOMxDev/...` |
 | Profile README not shown on profile page | Repo name ≠ username | Rename the repo to exactly `VANTOMxDev` |
-| Frame looks wrong in one theme | Only one frame SVG updated | Update both `vantomxdev-frame-dark.svg` and `vantomxdev-frame-light.svg` |
+| Frame looks wrong in one theme | Only one frame SVG updated | Update both `vantom-dev-frame-dark.svg` and `vantom-dev-frame-light.svg` |
 
 ---
 
