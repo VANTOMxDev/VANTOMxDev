@@ -9,9 +9,9 @@
 [![Collaboration](https://img.shields.io/badge/Open%20to-Meaningful%20Collaboration-0891b2?style=for-the-badge)](https://github.com/VANTOMxDev)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/vantom-dev-frame-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/vantom-dev-frame-light.svg" />
-  <img src="assets/vantom-dev-frame-dark.svg" alt="𝚅𝙰𝙽𝚃𝙾𝙼-𝙳𝚎𝚟 — Building Ideas Into Software" width="72%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/vantomxdev-frame-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/vantomxdev-frame-light.svg" />
+  <img src="assets/vantomxdev-frame-dark.svg" alt="𝚅𝙰𝙽𝚃𝙾𝙼x𝙳𝚎𝚟 — Building Ideas Into Software" width="72%" />
 </picture>
 
 ### 🛠️ Profile Setup Guide · دليل إعداد صفحة البروفايل
@@ -33,25 +33,23 @@ files it depends on, and how to update it safely.
 عليها، وطريقة تحديثه بأمان من غير كسر الروابط أو الصور.
 
 > **Note:** GitHub renders a profile README automatically only when the
-> repository name exactly matches the account username. The profile content
-> currently lives in the public repository
-> [`VANTOM-Dev`](https://github.com/VANTOMxDev/VANTOM-Dev). To enable automatic
-> rendering on the profile page, create a public repository named exactly
-> `VANTOMxDev` and move `README.md` plus the `assets/` folder into it.
+> repository name exactly matches the account username. This repository is
+> named `VANTOMxDev`, matching the account, so the profile README renders
+> automatically on https://github.com/VANTOMxDev.
 
 ---
 
 ## 🗂️ Repository structure / بنية المستودع
 
 ```text
-VANTOM-Dev/
+VANTOMxDev/
 ├── README.md                          # Bilingual profile page
 ├── SETUP.md                           # This guide
 └── assets/
     ├── vantomxdev-banner.png           # Profile banner
     ├── vantom-mark.svg                # Editable brand mark
-    ├── vantom-dev-frame-dark.svg      # Name frame (dark theme)
-    └── vantom-dev-frame-light.svg     # Name frame (light theme)
+    ├── vantomxdev-frame-dark.svg      # Name frame (dark theme)
+    └── vantomxdev-frame-light.svg     # Name frame (light theme)
 ```
 
 Keep the `assets/` folder beside `README.md`: every image path in the README
@@ -64,7 +62,7 @@ is relative, so moving a file without its assets breaks the rendering.
 ### 1. Sign in and open the repository
 
 1. Sign in to GitHub as [`VANTOMxDev`](https://github.com/VANTOMxDev).
-2. Open the [`VANTOM-Dev`](https://github.com/VANTOMxDev/VANTOM-Dev) repository.
+2. Open the [`VANTOMxDev`](https://github.com/VANTOMxDev/VANTOMxDev) repository.
 3. Work on the default branch (`main`) unless you are testing a redesign —
    use a separate branch for experiments and merge only after previewing.
 
@@ -76,8 +74,8 @@ Upload or edit the files while preserving their exact paths:
 - `SETUP.md`
 - `assets/vantomxdev-banner.png`
 - `assets/vantom-mark.svg`
-- `assets/vantom-dev-frame-dark.svg`
-- `assets/vantom-dev-frame-light.svg`
+- `assets/vantomxdev-frame-dark.svg`
+- `assets/vantomxdev-frame-light.svg`
 
 Commit with a clear message, for example:
 `docs(profile): refresh featured projects`.
@@ -144,8 +142,8 @@ those image lines does not affect the rest of the profile.
 | Banner or frame image is broken | `assets/` moved or renamed | Restore the exact relative paths beside `README.md` |
 | Stats cards are blank | Third-party endpoint rate-limited or down | Wait and recheck, or remove the card lines |
 | Old username in a link | Link predates the rename to `VANTOMxDev` | Update it to `github.com/VANTOMxDev/...` |
-| Profile README not shown on profile page | Repo name ≠ username | Create a public repo named exactly `VANTOMxDev` and move the files |
-| Frame looks wrong in one theme | Only one frame SVG updated | Update both `vantom-dev-frame-dark.svg` and `vantom-dev-frame-light.svg` |
+| Profile README not shown on profile page | Repo name ≠ username | Rename the repo to exactly `VANTOMxDev` |
+| Frame looks wrong in one theme | Only one frame SVG updated | Update both `vantomxdev-frame-dark.svg` and `vantomxdev-frame-light.svg` |
 
 ---
 
