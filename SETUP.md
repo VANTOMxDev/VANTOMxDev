@@ -48,7 +48,7 @@ VANTOM-Dev/
 ├── README.md                          # Bilingual profile page
 ├── SETUP.md                           # This guide
 └── assets/
-    ├── vantom-banner.png              # Profile banner
+    ├── vantomxdev-banner.png           # Profile banner
     ├── vantom-mark.svg                # Editable brand mark
     ├── vantom-dev-frame-dark.svg      # Name frame (dark theme)
     └── vantom-dev-frame-light.svg     # Name frame (light theme)
@@ -74,7 +74,7 @@ Upload or edit the files while preserving their exact paths:
 
 - `README.md`
 - `SETUP.md`
-- `assets/vantom-banner.png`
+- `assets/vantomxdev-banner.png`
 - `assets/vantom-mark.svg`
 - `assets/vantom-dev-frame-dark.svg`
 - `assets/vantom-dev-frame-light.svg`
